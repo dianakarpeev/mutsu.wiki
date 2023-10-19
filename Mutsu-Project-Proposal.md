@@ -69,46 +69,31 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 
 #### **Must-Have:**
 
-* **Meal Plan:**
-   - Users can easily add and subtract meals from their meal plan.
+* **Meal Plan:** Users can easily add and subtract meals from their meal plan.
 
-* **Grocery List:**
-   - Users can efficiently generate a grocery list based on their meal plan.
-   - They have the flexibility to customize it by adding or subtracting ingredients.
+* **Grocery List:** Users can efficiently generate a grocery list based on their meal plan and customize it by adding or subtracting ingredients.
 
-* **Checklist:**
-   - Users benefit from a convenient checklist feature for marking off grocery list items while shopping.
+* **Checklist:** Users benefit from a convenient checklist feature for marking off grocery list items while shopping.
 
-* **Recipe Collection:**
-   - Users can manage their recipe collection by viewing, editing and removing previously entered recipes.
-   - Users can enter new recipes via a user-friendly form.
+* **Recipe Collection:** Users can manage their recipe collection by viewing, editing and removing previously entered recipes. They can enter new recipes via a user-friendly form.
 
 #### **Nice to Have:**
 
-* **Recipe Search:**
-   - Users can effortlessly navigate through their recipe collection using a search bar.
+* **Recipe Search:** Users can effortlessly navigate through their recipe collection using a search bar.
 
-* **Recipe Categories:**
-   - Users can enhance their recipe collection's organization by creating, editing, or removing recipe categories (e.g., baking, breakfast, snack, lunch, etc.)
+* **Recipe Categories:** Users can organize their recipe collection by creating, editing, or removing recipe categories (e.g., baking, breakfast, snack, lunch, etc.)
 
-* **Grocery List History:**
-   - Users can access, edit, and remove previously generated grocery lists for reference.
+* **Grocery List History:** Users can access, edit, and remove previously generated grocery lists for reference.
 
-* **Multi-device:**
-   - Users can access their recipes and grocery lists across multiple mobile devices by registering and logging in.
+* **Multi-device:** Users can access their recipes and grocery lists across multiple mobile devices by registering and logging in.
 
-* **Pantry:**
-   - The application keeps track of previously purchased items and their usage in recipes, improving the accuracy of grocery list generation.
+* **Pantry:** The application keeps track of previously purchased items and their usage in recipes, improving the accuracy of grocery list generation.
 
-* **Weekly Add-Ons:**
-    - Users can create and edit a list of common ingredients that are automatically added to every grocery list, such as milk, eggs, and bread.
+* **Weekly Add-Ons:** Users can create and edit a list of common ingredients that are automatically added to every grocery list, such as milk, eggs, and bread.
 
-* **One-time Add-Ons:**
-    - Users have the option to create and edit one-time ingredient add-ons to the next generated grocery list.
+* **One-time Add-Ons:** Users have the option to create and edit one-time ingredient add-ons to the next generated grocery list.
 
-* **Measurements Standard Switch:**
-    - Users can switch between the US customary system and the metric system for displaying ingredient quantities, enhancing user flexibility.
-
+* **Measurements Standard Switch:** Users can switch between the US customary system and the metric system for displaying ingredient quantities.
 
 ### Coding Techniques/technologies: 
 
