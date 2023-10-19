@@ -4,23 +4,55 @@ Use the following wiki as a *template* for your own wiki -- note: you will need 
 
 ## Part A: Project Requirements
 
-Determine and document the requirements for the business logic of your web application for the group project.
-
 ### Introduction and Motivation
 
-Give the motivations for your project — what inspired it and what you hope to achieve. This should be in-line with the README you created in the previous part of the milestone.
+Our project's motivation stems from a desire to simplify the often daunting tasks of grocery shopping and meal planning. We would like to alleviate the mental load associated with these activities by giving users the capability to effortlessly generate a list that includes all the ingredients they require for their meals. Gone are the scattered lists and forgotten items!
 
-- what kind of problem are you trying to solve
-- what kind of capability to you want to provide the user
-- what kind of experience do you want to give the user.
+Through this, we aspire to offer users a simple and user-friendly experience, one that ensures a stress-free trip to the grocery store.
 
 ### Business Logic Requirements
 
-Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
+#### Home Page:
 
-	@@ -21,24 +25,32 @@ Identify your data needs, user interface requirements, key required operations a
+The home page welcomes users and serves as the entry point. It provides a user-friendly introduction to Mutsu with various images and colors. Positioned at the bottom is a navigation bar, granting users easy access to the various pages of the application. The navigation bar remains visible on every page, ensuring it's always accessible to the user, regardless of their current location within the application.
 
-Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
+#### Recipe Collection:
+
+Users can view, edit, or remove previously saved recipes. Recipes are displayed as labels that include the name and, if available, an image. These labels are organized in a scrollable grid, providing easy navigation. By clicking on any label, users can access a recipe's details to edit or remove it completely.
+
+Additionally, they have the ability to create new recipe entries through a user-friendly form, accessible by a dedicated button.
+
+Each recipe entry should contain the following information:
+* A unique name.
+* A list of ingredients (a minimum of two).
+* Portion yield.
+* The option to include an image.
+* The option to add a web URL for reference.
+
+Each ingredient within a recipe must possess a unique name and a specified quantity. When entering the quantity for a new ingredient, users can conveniently select from a dropdown menu containing standardized measurements, including options like teaspoons, tablespoons, and cups.
+
+#### Meal Plan:
+
+Within this page, users can organize their dining schedule for the upcoming week. Should the user have not added any recipes to their collection, they will be unable to create a meal plan. A scrollable grid showcases their recipe collection. Within each recipe label, users can adjust the number of meals they'd like using plus and minus buttons, with the default set to zero. 
+
+To aid users in tracking their selections, the total number of meals they've chosen is conveniently displayed at the top of the page.
+
+Users must select at least one meal before proceeding. Once completed, they can confirm their selections using a dedicated button at the bottom of the screen. A grocery list is subsequently generated based on the input, and the user is redirected to the following screen.
+
+#### Grocery List:
+
+Following the creation of a meal plan, users can view the automatically generated grocery list. Ingredients are categorized by aisle (e.g., produce, dairy, etc.) to simplify the user's navigation through the grocery store.
+
+A grocery list must include: 
+* The date of generation, serving as a title.
+* A list of ingredients (a minimum of two) with their respective quantities.
+* No duplicate ingredients. If two different recipes require the same ingredient, their quantities should be added together.
+
+Every ingredient quantity must undergo accurate conversion, ensuring it is presented in a easy-to-read format. For instance, it should be displayed as "one cup of flour" rather than "sixteen tablespoons."
+
+Users can modify the grocery list by adding or removing items as necessary, and the list will dynamically update in real-time to reflect these changes.
+
+While at the grocery store, users can check off ingredients from the list by simply clicking the checkbox next to each ingredient's name, providing them with a convenient way to keep track of their shopping progress.
 
 ## Part B: Interface Requirements
 
@@ -35,7 +67,48 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 
 ### Application Features
 
-Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
+#### **Must-Have:**
+
+* **Meal Plan:**
+   - Users can easily add and subtract meals from their meal plan.
+
+* **Grocery List:**
+   - Users can efficiently generate a grocery list based on their meal plan.
+   - They have the flexibility to customize it by adding or subtracting ingredients.
+
+* **Checklist:**
+   - Users benefit from a convenient checklist feature for marking off grocery list items while shopping.
+
+* **Recipe Collection:**
+   - Users can manage their recipe collection by viewing, editing and removing previously entered recipes.
+   - Users can enter new recipes via a user-friendly form.
+
+#### **Nice to Have:**
+
+* **Recipe Search:**
+   - Users can effortlessly navigate through their recipe collection using a search bar.
+
+* **Recipe Categories:**
+   - Users can enhance their recipe collection's organization by creating, editing, or removing recipe categories (e.g., baking, breakfast, snack, lunch, etc.)
+
+* **Grocery List History:**
+   - Users can access, edit, and remove previously generated grocery lists for reference.
+
+* **Multi-device:**
+   - Users can access their recipes and grocery lists across multiple mobile devices by registering and logging in.
+
+* **Pantry:**
+   - The application keeps track of previously purchased items and their usage in recipes, improving the accuracy of grocery list generation.
+
+* **Weekly Add-Ons:**
+    - Users can create and edit a list of common ingredients that are automatically added to every grocery list, such as milk, eggs, and bread.
+
+* **One-time Add-Ons:**
+    - Users have the option to create and edit one-time ingredient add-ons to the next generated grocery list.
+
+* **Measurements Standard Switch:**
+    - Users can switch between the US customary system and the metric system for displaying ingredient quantities, enhancing user flexibility.
+
 
 ### Coding Techniques/technologies: 
 
