@@ -205,6 +205,38 @@ Allow ingredients to be checked off once they are bought by the user
 * Assigned to:
 * Deadline:
 
+#### About us
+
+Add an About us screen with relevant information
+* Assigned to:
+* Deadline:
+
+#### Login/Register page
+
+Create a screen to either log in or create a new account
+* Assigned to:
+* Deadline:
+
+Add the ability to log in to an existing account
+* Assigned to:
+* Deadline:
+
+Add the ability to register a new account
+* Assigned to:
+* Deadline:
+
+Disable the ability to log in or register once the user is signed in
+* Assigned to:
+* Deadline:
+
+Enable the ability to log out once the user is logged in
+* Assigned to:
+* Deadline:
+
+Disable the ability to log out when the user isn't signed in
+* Assigned to:
+* Deadline:
+
 ### Coordination plan
 
 Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
