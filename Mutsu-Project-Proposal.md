@@ -77,6 +77,8 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 
 * **Recipe Collection:** Users can manage their recipe collection by viewing, editing and removing previously entered recipes. They can enter new recipes via a user-friendly form.
 
+* **Multi-device:** Users can access their recipes and grocery lists across multiple mobile devices by registering and logging in.
+
 #### **Nice to Have:**
 
 * **Recipe Search:** Users can effortlessly navigate through their recipe collection using a search bar.
@@ -84,8 +86,6 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 * **Recipe Categories:** Users can organize their recipe collection by creating, editing, or removing recipe categories (e.g., baking, breakfast, snack, lunch, etc.)
 
 * **Grocery List History:** Users can access, edit, and remove previously generated grocery lists for reference.
-
-* **Multi-device:** Users can access their recipes and grocery lists across multiple mobile devices by registering and logging in.
 
 * **Pantry:** The application keeps track of previously purchased items and their usage in recipes, improving the accuracy of grocery list generation.
 
