@@ -60,10 +60,10 @@ Design and document a proposal for a coherent, consistent application that will 
 
 ### Interface Design
 
-Describe the inspiration for your interface design. Provide detailed mock-ups of the interface, sufficient to identify the aesthetics and key functionality. This section should clearly inform front-end development.
-
-- A mock-up should be given for each key feature.
-- Mockups may be created with computer software or hand-drawn.
+![Recipe Collection](file:///C:/Users/lyonf/Downloads/Cookbook.png)
+![Recipe Information](file:///C:/Users/lyonf/Downloads/Recipe-Information.png)
+![Meal Plan](file:///C:/Users/lyonf/Downloads/Meal-Plan.png)
+![Grocery List](file:///C:/Users/lyonf/Downloads/Grocery-List.png)
 
 ### Application Features
 
