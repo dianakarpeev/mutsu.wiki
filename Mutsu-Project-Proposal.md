@@ -149,6 +149,36 @@ Add the ability to remove recipes
 * Assigned to:
 * Deadline:
 
+#### Meal plan
+
+Create the screen that holds the functionality of the meal plan
+* Assigned to:
+* Deadline:
+
+Add the ability to plan out when they will have each of the recipes currently in their collection
+* Assigned to:
+* Deadline:
+
+Add the ability to edit the amount of each recipe the user will have throughout the week
+* Assigned to:
+* Deadline:
+
+Display the current meal plan and recipe statistics to facilitate the process for the user
+* Assigned to:
+* Deadline:
+
+Limit the functionality of this page to only working once at least one recipe has been added to a user's collection
+* Assigned to:
+* Deadline:
+
+Add the ability to confirm the meal plan
+* Assigned to:
+* Deadline:
+
+Generate a grocery list once the meal plan has been confirmed
+* Assigned to:
+* Deadline:
+
 ### Coordination plan
 
 Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
