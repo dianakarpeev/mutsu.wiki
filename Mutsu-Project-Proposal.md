@@ -130,148 +130,217 @@ Create the Home page and add relevant information to it
 #### Recipe Collection
 
 Create the page that holds the recipe collection functionality
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to create a new recipe
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Display the available recipes
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to edit recipes
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to remove recipes
+* Importance: Mandatory
+* Assigned to:
+* Deadline:
+
+Add the ability to search through the recipes
+* Importance: Nice to have
+* Assigned to:
+* Deadline:
+
+Add the ability to categorize the recipes
+* Importance: Nice to have
 * Assigned to:
 * Deadline:
 
 #### Meal plan
 
 Create the screen that holds the functionality of the meal plan
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to plan out when they will have each of the recipes currently in their collection
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to edit the amount of each recipe the user will have throughout the week
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Display the current meal plan and recipe statistics to facilitate the process for the user
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Limit the functionality of this page to only working once at least one recipe has been added to a user's collection
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to confirm the meal plan
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Generate a grocery list once the meal plan has been confirmed
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 #### Grocery List
 
 Create the page to hold the grocery list functionality
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Display the ingredients in their proper categories
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Allow addition of ingredients to the grocery list
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Allow removal of ingredients from the grocery list
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Convert the ingredient quantities to easy to the simplest measurements
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Allow ingredients to be checked off once they are bought by the user
+* Importance: Mandatory
+* Assigned to:
+* Deadline:
+
+Allow user to access and modify past grocery lists
+* Importance: Nice to have
+* Assigned to:
+* Deadline:
+
+Keep track of possible ingredients already in the user's pantry from past grocery lists and meal plans
+* Importance: Nice to have
+* Assigned to:
+* Deadline:
+
+Allow users to set up weekly add-ons that are ingredients that should be added to the grocery list automatically every week
+* Importance: Nice to have
+* Assigned to:
+* Deadline:
+
+Allow users to create one time add-ons of ingredients to add to the next grocery list
+* Importance: Nice to have
+* Assigned to:
+* Deadline:
+
+Allow users to switch from metric system to US customary system for all ingredient quantities
+* Importance: Nice to have
 * Assigned to:
 * Deadline:
 
 #### About us
 
 Add an About us screen with relevant information
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 #### Login/Register page
 
 Create a screen to either log in or create a new account
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to log in to an existing account
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add the ability to register a new account
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Disable the ability to log in or register once the user is signed in
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Enable the ability to log out once the user is logged in
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Disable the ability to log out when the user isn't signed in
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 #### Navigation
 
 Add a navigation bar that is shows up on every screen
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add navigation to the recipe collection screen
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add navigation to the meal plan screen
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add navigation to the grocery list screen
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add navigation to the login/register screen
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add navigation to the about us screen
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Add navigation to the home screen
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
 Disable navigation to whatever screen the user is currently at
+* Importance: Nice to have
 * Assigned to:
 * Deadline:
 
 Enable navigation to the screen the user was previously at
+* Importance: Nice to have
 * Assigned to:
 * Deadline:
 
