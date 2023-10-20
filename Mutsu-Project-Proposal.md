@@ -237,6 +237,44 @@ Disable the ability to log out when the user isn't signed in
 * Assigned to:
 * Deadline:
 
+#### Navigation
+
+Add a navigation bar that is shows up on every screen
+* Assigned to:
+* Deadline:
+
+Add navigation to the recipe collection screen
+* Assigned to:
+* Deadline:
+
+Add navigation to the meal plan screen
+* Assigned to:
+* Deadline:
+
+Add navigation to the grocery list screen
+* Assigned to:
+* Deadline:
+
+Add navigation to the login/register screen
+* Assigned to:
+* Deadline:
+
+Add navigation to the about us screen
+* Assigned to:
+* Deadline:
+
+Add navigation to the home screen
+* Assigned to:
+* Deadline:
+
+Disable navigation to whatever screen the user is currently at
+* Assigned to:
+* Deadline:
+
+Enable navigation to the screen the user was previously at
+* Assigned to:
+* Deadline:
+
 ### Coordination plan
 
 Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
