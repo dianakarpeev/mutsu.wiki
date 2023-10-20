@@ -1,5 +1,3 @@
-Use the following wiki as a *template* for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
-
 *Original Template curtesy of Michael Haaf: https://github.com/michaelhaaf*
 
 ## Part A: Project Requirements
@@ -56,14 +54,45 @@ While at the grocery store, users can check off ingredients from the list by sim
 
 ## Part B: Interface Requirements
 
-Design and document a proposal for a coherent, consistent application that will meet the business logic requirements defined in Part A, as well as the technical, functional and soft requirements of the project
-
 ### Interface Design
 
-![Recipe Collection](https://i.imgur.com/l0Ogfv7.png)<br>
-![Recipe Information](https://i.imgur.com/8RC6pDn.png)<br>
-![Meal Plan](https://i.imgur.com/IUZnYkN.png)<br>
-![Grocery List](https://i.imgur.com/Ya5aCKt.png)<br>
+![Home](https://i.imgur.com/duYSLYD.png)<br>
+**Home**: Page that welcomes non-authenticated users - entry point. 
+
+Contains our logo and a brief introduction paragraph to the application. Under the static information, there is a login button and signup button. At the bottom of the application, the navigation bar will always be present.
+
+![Recipe Collection](https://i.imgur.com/Zas3N0Y.png)<br>
+**Recipe Collection**: Page displaying an authenticated user's recipe collection - accessible through the navigation bar. 
+
+At the very top, there is the name of the page and a button to add a new recipe. Underneath, there is a grid of cards displaying the recipe name and, if present, the image.
+
+All the cards are clickable and redirect the user to the recipe's information.
+
+![Recipe Information](https://i.imgur.com/O6eUhpe.png)<br>
+**Recipe Information**: Page displaying an existing recipe's information - accessible through the recipe collection.
+
+At the very top, there are two buttons: edit and delete. The page's main content is a form with all the fields filled out with the recipe's information. The form contains the following fields: 
+- Name
+- Ingredients
+- Web URL
+- Image
+
+![Meal Plan](https://i.imgur.com/dOHyXAa.png)<br>
+**Meal Plan**: Page allowing users to create a meal plan - accessible through the navigation bar.
+
+The page's main content is a grid of cards containing:
+- Recipe name
+- Number of meals selected
+- Plus and minus buttons
+
+Underneath it, there is a counter displaying the current amount of meals selected and a button to confirm the selection. When the button is clicked, a pop up appears with a list of all the meals selected. 
+
+Once confirmed, a grocery list is generated using the input, and the user is redirected to the grocery list page.
+
+![Grocery List](https://i.imgur.com/MgYKisn.png)<br>
+**Grocery List**: Page displaying generated grocery list - accessible through the meal plan.
+
+Displays the page title and the timestamp at the very top. The page's main content is a list of ingredients (with their quantities) separated by food categories. Each ingredients on the list is surrounded by a checkbox and a delete button. Underneath the list, there is a dropdown to add an ingredient to the list. Next to it, there is an add button.
 
 ### Application Features
 
@@ -350,4 +379,13 @@ Enable navigation to the screen the user was previously at
 
 ### Coordination plan
 
-Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
+#### Coding Coordination
+All our coordination regarding our code is going to be through our shared GitHub repository. Each of us has Android Studio on our personal machines (to varying degrees of functioning) to allow for better working on the move as well. Mel has AS on both Windows and Linux.
+
+#### Document Coordination
+Our primary tools are from Google Drive, using Docs and Slides to share and work on work together. Our secondary document coordination is Discord, given our use of pinning important information while talking.
+
+#### Communication Coordination
+Our primary communication comes from Discord, where we each spend most our time when talking about this project. Our secondary communication is through Instagram. Finally, in last-case scenarios, Mel has contact information for both Breanna and Diana should Discord and Instagram not work, and we always have classes and other school time to talk in person.
+
+Schedule wise, we're working on an as-needed basis. We've talked about possible schedule conflicts, and it shows that outside of class time, we can plan for meetings on Mondays, Wednesdays, Thursdays after class, Saturday nights, and all day Sunday. Our goal is usually async working, however, to avoid any merge conflicts or stepping on each other's toes.
