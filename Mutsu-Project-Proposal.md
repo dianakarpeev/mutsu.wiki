@@ -179,6 +179,32 @@ Generate a grocery list once the meal plan has been confirmed
 * Assigned to:
 * Deadline:
 
+#### Grocery List
+
+Create the page to hold the grocery list functionality
+* Assigned to:
+* Deadline:
+
+Display the ingredients in their proper categories
+* Assigned to:
+* Deadline:
+
+Allow addition of ingredients to the grocery list
+* Assigned to:
+* Deadline:
+
+Allow removal of ingredients from the grocery list
+* Assigned to:
+* Deadline:
+
+Convert the ingredient quantities to easy to the simplest measurements
+* Assigned to:
+* Deadline:
+
+Allow ingredients to be checked off once they are bought by the user
+* Assigned to:
+* Deadline:
+
 ### Coordination plan
 
 Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
