@@ -60,10 +60,10 @@ Design and document a proposal for a coherent, consistent application that will 
 
 ### Interface Design
 
-![Recipe Collection](file:///C:/Users/lyonf/Downloads/Cookbook.png)
-![Recipe Information](file:///C:/Users/lyonf/Downloads/Recipe-Information.png)
-![Meal Plan](file:///C:/Users/lyonf/Downloads/Meal-Plan.png)
-![Grocery List](file:///C:/Users/lyonf/Downloads/Grocery-List.png)
+![Recipe Collection](https://i.imgur.com/l0Ogfv7.png)<br>
+![Recipe Information](https://i.imgur.com/8RC6pDn.png)<br>
+![Meal Plan](https://i.imgur.com/IUZnYkN.png)<br>
+![Grocery List](https://i.imgur.com/Ya5aCKt.png)<br>
 
 ### Application Features
 
