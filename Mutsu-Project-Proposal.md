@@ -121,6 +121,34 @@ Ideally, this section of your proposal can link to a set of issues you have crea
 
 All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
 
+#### Home Page
+
+Create the Home page and add relevant information to it
+* Assigned to:
+* Deadline:
+
+#### Recipe Collection
+
+Create the page that holds the recipe collection functionality
+* Assigned to:
+* Deadline:
+
+Add the ability to create a new recipe
+* Assigned to:
+* Deadline:
+
+Display the available recipes
+* Assigned to:
+* Deadline:
+
+Add the ability to edit recipes
+* Assigned to:
+* Deadline:
+
+Add the ability to remove recipes
+* Assigned to:
+* Deadline:
+
 ### Coordination plan
 
 Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
