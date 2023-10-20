@@ -136,11 +136,30 @@ Create a development plan for successfully completing the project. The plan must
 
 ### Timeline
 
-Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
+#### October 6
+By October 6, we should have the bones of our app created. The recipe collection, meal plan, and grocery list screens should all be created with minimal functionality to them. There should also be a navigation bar that shows up for each screen and allows proper navigation through all the screens.
 
-	@@ -51,13 +63,15 @@ Take into account Assignment deadlines from the calendar as well. Note: assignme
-        Most classes in late October and throughout November will be available for lab time, as we will have covered most course concepts.
-        Take into account the [Academic Calendar](https://johnabbott.qc.ca/wp-content/uploads/2023/05/DAY_Academic-Calendar_2023-2024_Final_March_2023.pdf) in your planning.
+#### October 27
+By October 27, there should be two new screens added to our application: the Home screen and the About Us screen. These screens are just informational and provide no functionality to the app. There should also be proper navigation to and from both of these screens.
+
+#### November 3
+By November 3, the three main screens (Recipe Collection, Meal Plan, and Grocery List) should have more functionality. The CRUD elements for the recipes, the meal plan, and the grocery list should be fully working and implemented. 
+In the meal plan screen, there should also be a new button to confirm the selected meals. When the meals are confirmed, a grocery list should be automatically generated.
+
+#### November 15:
+By November 15, another screen should be added to the application. This would be the login and registration screen. There should also be proper navigation to and from this new screen.
+
+#### November 17:
+By November 17, all the login and registration logic and functionality should be done. A user should be able to login or register, which would unlock the functionality of the recipe collection, meal plan, and grocery list screens. The user should also be able to log out after they have logged in.
+
+#### November 20
+By November 20, there should be more logic surrounding logging in and out. When the user is logged in, they should not be able to log in again. When the user isn't logged in, they shouldn't have the ability to log out.
+
+#### December 1
+By December 1, certain aspects about the app should be improved. Ingredient quantities should be converted to their simplest value. The user should be able to plan out when they will eat each meal. The meal plan should also be improved to only let a user make one if at least one meal has been selected. The grocery lists should be displayed in categories so it is easier to find them. The user should also be able to check off items on their grocery list once they've bought them.
+
+#### December 7
+By December 7, all of our mandatory elements of our app should be completed. This is now the time to add any nice to have elements.
 
 ### Tasking plan
 
@@ -207,7 +226,7 @@ Create the screen that holds the functionality of the meal plan
 Add the ability to plan out when they will have each of the recipes currently in their collection
 * Importance: Mandatory
 * Assigned to:
-* Deadline: November 3
+* Deadline: December 1
 
 Add the ability to edit the amount of each recipe the user will have throughout the week
 * Importance: Mandatory
@@ -222,7 +241,7 @@ Display the current meal plan and recipe statistics to facilitate the process fo
 Limit the functionality of this page to only working once at least one recipe has been added to a user's collection
 * Importance: Mandatory
 * Assigned to:
-* Deadline: November 17
+* Deadline: December 1
 
 Add the ability to confirm the meal plan
 * Importance: Mandatory
@@ -244,7 +263,7 @@ Create the page to hold the grocery list functionality
 Display the ingredients in their proper categories
 * Importance: Mandatory
 * Assigned to:
-* Deadline: November 17
+* Deadline: December 1
 
 Allow addition of ingredients to the grocery list
 * Importance: Mandatory
@@ -264,7 +283,7 @@ Convert the ingredient quantities to easy to the simplest measurements
 Allow ingredients to be checked off once they are bought by the user
 * Importance: Mandatory
 * Assigned to:
-* Deadline: November 17
+* Deadline: December 1
 
 Allow user to access and modify past grocery lists
 * Importance: Nice to have
@@ -355,7 +374,7 @@ Add navigation to the grocery list screen
 Add navigation to the login/register screen
 * Importance: Mandatory
 * Assigned to:
-* Deadline: November 17
+* Deadline: November 15
 
 Add navigation to the about us screen
 * Importance: Mandatory
