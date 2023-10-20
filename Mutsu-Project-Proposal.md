@@ -126,9 +126,16 @@ Displays the page title and the timestamp at the very top. The page's main conte
 
 ### Coding Techniques/technologies: 
 
-The core coding techniques and technologies that will be used should be documented. Document these even if they are largely in line with what we have done in class (i.e., state explicitly that you are using the Jetpack Compose framework). If you are planning to use methods not covered in class, document them in sufficient detail to inform development. Take a look at the [sample compose apps](https://github.com/android/compose-samples/tree/main) we saw in Milestone 1 for inspiration.
+We are planning on using Kotlin and Jetpack Compose as it is what we are most familiar with for mobile development and have practiced in class.
 
-The goal of this design section is to be as comprehensive as possible in specifying what you will implement and how. But, you are allowed to adapt things as appropriate as development proceeds. E.g., a technique turns out to be too hard, a 3rd party tool doesn’t meet the need the way you thought it would, you identify a new technique that could add some interesting functionality, etc.
+For our database, we are looking into using either MongoDB or JSON serialization. MongoDB saves on space since the data is stored elsewhere, but requires a data connection. On the other hand, JSON serialization works offline, but would require more space. 
+
+We are leaning towards using MongoDB as we are more familiar with it and it fits wells with our plans to implement users authentication and registration, but we will see as development continues.
+
+As well, we'd like to use the MVC architectural pattern:  
+- Our view will consist of Jetpack composables.
+- Our backend will be organized into distinct models to ensure a more modular and loosely coupled codebase. For instance, we will create a validation logic model responsible for managing user input validation, along with separate models for each database collection. 
+- We'll incorporate controllers to handle incoming requests.
 
 ## Part C: Project Planning
 
@@ -176,7 +183,7 @@ Here are all the tasks we will have to complete to finish our app. They are all 
 
 Create the Home page and add relevant information to it
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Diana
 * Deadline: October 27
 
 #### Recipe Collection
@@ -188,7 +195,7 @@ Create the page that holds the recipe collection functionality
 
 Add the ability to create a new recipe
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Diana
 * Deadline: November 3
 
 Display the available recipes
@@ -198,22 +205,22 @@ Display the available recipes
 
 Add the ability to edit recipes
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Diana
 * Deadline: November 3
 
 Add the ability to remove recipes
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Diana
 * Deadline: November 3
 
 Add the ability to search through the recipes
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Diana
 * Deadline: December 7
 
 Add the ability to categorize the recipes
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Diana
 * Deadline: December 7
 
 #### Meal Plan
@@ -225,7 +232,7 @@ Create the screen that holds the functionality of the meal plan
 
 Add the ability to plan out when they will have each of the recipes currently in their collection
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Mel
 * Deadline: December 1
 
 Add the ability to edit the amount of each recipe the user will have throughout the week
@@ -235,22 +242,22 @@ Add the ability to edit the amount of each recipe the user will have throughout 
 
 Display the current meal plan and recipe statistics to facilitate the process for the user
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Mel
 * Deadline: November 3
 
 Limit the functionality of this page to only working once at least one recipe has been added to a user's collection
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Mel
 * Deadline: December 1
 
 Add the ability to confirm the meal plan
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Mel
 * Deadline: November 3
 
 Generate a grocery list once the meal plan has been confirmed
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Mel
 * Deadline: November 3
 
 #### Grocery List
@@ -262,7 +269,7 @@ Create the page to hold the grocery list functionality
 
 Display the ingredients in their proper categories
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: December 1
 
 Allow addition of ingredients to the grocery list
@@ -277,76 +284,76 @@ Allow removal of ingredients from the grocery list
 
 Convert the ingredient quantities to easy to the simplest measurements
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: December 1
 
 Allow ingredients to be checked off once they are bought by the user
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: December 1
 
 Allow user to access and modify past grocery lists
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: December 7
 
 Keep track of possible ingredients already in the user's pantry from past grocery lists and meal plans
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Mel
 * Deadline: December 7
 
 Allow users to set up weekly add-ons that are ingredients that should be added to the grocery list automatically every week
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: December 7
 
 Allow users to create one time add-ons of ingredients to add to the next grocery list
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Mel
 * Deadline: December 7
 
 Allow users to switch from metric system to US customary system for all ingredient quantities
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Diana
 * Deadline: December 7
 
 #### About Us page
 
 Add an About us screen with relevant information
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Diana
 * Deadline: October 27
 
 #### Login/Register Page
 
 Create a screen to either log in or create a new account
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: November 15
 
 Add the ability to log in to an existing account
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: November 17
 
 Add the ability to register a new account
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: November 17
 
 Disable the ability to log in or register once the user is signed in
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: November 20
 
 Enable the ability to log out once the user is logged in
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: November 17
 
 Disable the ability to log out when the user isn't signed in
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: November 20
 
 #### Navigation
@@ -373,27 +380,27 @@ Add navigation to the grocery list screen
 
 Add navigation to the login/register screen
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Breanna
 * Deadline: November 15
 
 Add navigation to the about us screen
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Diana
 * Deadline: October 27
 
 Add navigation to the home screen
 * Importance: Mandatory
-* Assigned to:
+* Assigned to: Diana
 * Deadline: October 27
 
 Disable navigation to whatever screen the user is currently at
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Mel
 * Deadline: December 7
 
 Enable navigation to the screen the user was previously at
 * Importance: Nice to have
-* Assigned to:
+* Assigned to: Mel
 * Deadline: December 7
 
 ### Coordination plan
