@@ -115,15 +115,19 @@ Indicate the key milestones of the project. You will find the [course calendar](
 
 ### Tasking plan
 
-Indicate, as much as possible, all the tasks involved in the project and who those tasks are assigned to. You should break tasks up into subtasks as appropriate. For each task, **create an issue on your GitHub Project that corresponds to that task**. **Each issue should be detailed with a short prose description at least one sentence long**. As much as possible, indicate any dependencies between tasks. 
-
-Ideally, this section of your proposal can link to a set of issues you have created on GitHub.
-
-All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
+Here are all the tasks we will have to complete to finish our app. They are all separated into categories: 
+* tasks related to the Home Page
+* tasks related to the Recipe Collection
+* tasks related to Meal Plan
+* tasks related to the Grocery List
+* tasks related to the About Us page
+* tasks related to logging in and registering an account
+* tasks related to navigating through the app
 
 #### Home Page
 
 Create the Home page and add relevant information to it
+* Importance: Mandatory
 * Assigned to:
 * Deadline:
 
@@ -164,7 +168,7 @@ Add the ability to categorize the recipes
 * Assigned to:
 * Deadline:
 
-#### Meal plan
+#### Meal Plan
 
 Create the screen that holds the functionality of the meal plan
 * Importance: Mandatory
@@ -258,14 +262,14 @@ Allow users to switch from metric system to US customary system for all ingredie
 * Assigned to:
 * Deadline:
 
-#### About us
+#### About Us page
 
 Add an About us screen with relevant information
 * Importance: Mandatory
 * Assigned to:
 * Deadline:
 
-#### Login/Register page
+#### Login/Register Page
 
 Create a screen to either log in or create a new account
 * Importance: Mandatory
