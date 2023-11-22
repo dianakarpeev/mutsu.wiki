@@ -102,8 +102,6 @@ Displays the page title and the timestamp at the very top. The page's main conte
 
 * **Grocery List:** Users can efficiently generate a grocery list based on their meal plan and customize it by adding or subtracting ingredients.
 
-* **Checklist:** Users benefit from a convenient checklist feature for marking off grocery list items while shopping.
-
 * **Recipe Collection:** Users can manage their recipe collection by viewing, editing and removing previously entered recipes. They can enter new recipes via a user-friendly form.
 
 * **Multi-device:** Users can access their recipes and grocery lists across multiple mobile devices by registering and logging in.
@@ -123,6 +121,8 @@ Displays the page title and the timestamp at the very top. The page's main conte
 * **One-time Add-Ons:** Users have the option to create and edit one-time ingredient add-ons to the next generated grocery list.
 
 * **Measurements Standard Switch:** Users can switch between the US customary system and the metric system for displaying ingredient quantities.
+
+* **Checklist:** Users benefit from a convenient checklist feature for marking off grocery list items while shopping.
 
 ### Coding Techniques/technologies: 
 
@@ -163,7 +163,7 @@ By November 17, all the login and registration logic and functionality should be
 By November 20, there should be more logic surrounding logging in and out. When the user is logged in, they should not be able to log in again. When the user isn't logged in, they shouldn't have the ability to log out.
 
 #### December 1
-By December 1, certain aspects about the app should be improved. Ingredient quantities should be converted to their simplest value. The user should be able to plan out when they will eat each meal. The meal plan should also be improved to only let a user make one if at least one meal has been selected. The grocery lists should be displayed in categories so it is easier to find them. The user should also be able to check off items on their grocery list once they've bought them.
+By December 1, certain aspects about the app should be improved. Ingredient quantities should be converted to their simplest value. The user should be able to plan out when they will eat each meal. The meal plan should also be improved to only let a user make one if at least one meal has been selected. The grocery lists should be displayed in categories so it is easier to find them.
 
 #### December 7
 By December 7, all of our mandatory elements of our app should be completed. This is now the time to add any nice to have elements.
@@ -288,9 +288,9 @@ Convert the ingredient quantities to easy to the simplest measurements
 * Deadline: December 1
 
 Allow ingredients to be checked off once they are bought by the user
-* Importance: Mandatory
+* Importance: Nice to have
 * Assigned to: Breanna
-* Deadline: December 1
+* Deadline: December 7
 
 Allow user to access and modify past grocery lists
 * Importance: Nice to have
