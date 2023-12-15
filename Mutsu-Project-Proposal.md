@@ -132,10 +132,11 @@ For our database, we are looking into using either MongoDB or JSON serialization
 
 We are leaning towards using MongoDB as we are more familiar with it and it fits wells with our plans to implement users authentication and registration, but we will see as development continues.
 
+UPDATE: We ended up using local storage with Proto DataStore. This is used for the recipes and the ingredients. User authentication and storage uses Firebase, which is a service provided by Google that we learned about in class.
+
 As well, we'd like to use the MVC architectural pattern:  
 - Our view will consist of Jetpack composables.
 - Our backend will be organized into distinct models to ensure a more modular and loosely coupled codebase. For instance, we will create a validation logic model responsible for managing user input validation, along with separate models for each database collection. 
-- We'll incorporate controllers to handle incoming requests.
 
 ## Part C: Project Planning
 
@@ -146,27 +147,43 @@ Create a development plan for successfully completing the project. The plan must
 #### October 6
 By October 6, we should have the bones of our app created. The recipe collection, meal plan, and grocery list screens should all be created with minimal functionality to them. There should also be a navigation bar that shows up for each screen and allows proper navigation through all the screens.
 
+We were able to get all of this done on time.
+
 #### October 27
 By October 27, there should be two new screens added to our application: the Home screen and the About Us screen. These screens are just informational and provide no functionality to the app. There should also be proper navigation to and from both of these screens.
+
+This, unfortunately ended up taking a little longer than we expected, so it was not completed on time. We were able to get nearly everything done for the November 3rd milestone, although the About Us page only had proper information added to it for the December 15th milestone.
 
 #### November 3
 By November 3, the three main screens (Recipe Collection, Meal Plan, and Grocery List) should have more functionality. The CRUD elements for the recipes, the meal plan, and the grocery list should be fully working and implemented. 
 In the meal plan screen, there should also be a new button to confirm the selected meals. When the meals are confirmed, a grocery list should be automatically generated.
 
+We were able to implement most of the CRUD operations that we wanted to get done, but it took a little longer to finish all of the recipe CRUD operations. Those were completed before the December 1st milestone. As for the meal confirmation, it was only completed for the December 15th milestone.
+
 #### November 15:
 By November 15, another screen should be added to the application. This would be the login and registration screen. There should also be proper navigation to and from this new screen.
+
+Navigation ended up taking longer to do than we expected, so this part was completed for the November 23rd milestone.
 
 #### November 17:
 By November 17, all the login and registration logic and functionality should be done. A user should be able to login or register, which would unlock the functionality of the recipe collection, meal plan, and grocery list screens. The user should also be able to log out after they have logged in.
 
+As stated for the November 15th goal, navigation took longer to do so this was only completed for the December 1st milestone.
+
 #### November 20
 By November 20, there should be more logic surrounding logging in and out. When the user is logged in, they should not be able to log in again. When the user isn't logged in, they shouldn't have the ability to log out.
 
+This was all completed by December 1st.
+
 #### December 1
-By December 1, certain aspects about the app should be improved. Ingredient quantities should be converted to their simplest value. The user should be able to plan out when they will eat each meal. The meal plan should also be improved to only let a user make one if at least one meal has been selected. The grocery lists should be displayed in categories so it is easier to find them.
+By December 1, certain aspects about the app should be improved. Ingredient quantities should be converted to their simplest value. The user should be able to plan out when they will eat each meal. The meal plan should also be improved to only let a user make one if at least one meal has been selected. It would be an added bonus if the grocery lists could be displayed in categories so it is easier to find them.
+
+Since navigation and the addition of figuring out storage took so much time and effort, we had shifted our goals for this milestone to instead complete things we were behind on. Everything that we wanted to complete by this milestone was pushed to the December 15th milestone.
 
 #### December 7
 By December 7, all of our mandatory elements of our app should be completed. This is now the time to add any nice to have elements.
+
+Since there are strikes going on with the teacher's union, this milestone was pushed to be December 15th. Since we fell behind throughout the semester, our goals for this milestone changed to be completing all the mandatory elements of our app. We unfortunately did not have enough time to complete the majority of our nice to have elements.
 
 ### Tasking plan
 
